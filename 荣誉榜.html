@@ -3,58 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="面包护卫队荣誉榜——记录成员们获得的每一项荣誉。">
     <title>面包护卫队官网｜荣誉榜</title>
+    <link rel="stylesheet" href="style.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: linear-gradient(rgba(0, 0, 20, 0.55), rgba(0, 0, 20, 0.55)),
-                        url('星空.jpg') no-repeat center center fixed;
-            background-size: cover;
-            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
-        }
-
-        /* 顶部导航栏：Logo 在左上角，链接靠左排列 */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            background: rgba(0, 0, 0, 0.6);
-            display: flex;
-            align-items: center;
-            gap: 28px;
-            padding: 8px 24px;
-        }
-
-        nav .brand img {
-            height: 38px;
-            width: auto;
-            display: block;
-        }
-
-        nav a {
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 20px;
-        }
-
-        nav a:hover,
-        nav a.current {
-            color: greenyellow;
-        }
-
-        .wrap {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 16px;
-            text-align: center;
-        }
-
         /* 图片自适应：不超出容器，保持比例 */
         img {
             max-width: 100%;
@@ -73,6 +25,35 @@
             width: 100%;
             max-width: 800px;
             margin: 16px auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        /* 荣誉按年份分组 */
+        .year-label {
+            color: greenyellow;
+            font-size: 22px;
+            font-weight: bold;
+            margin: 26px 0 12px;
+        }
+
+        .honor {
+            background: rgba(255, 255, 255, 0.06);
+            border-left: 3px solid red;
+            border-radius: 8px;
+            padding: 14px 18px;
+            max-width: 800px;
+            margin: 0 auto 12px;
+            text-align: left;
+        }
+
+        .honor .who {
+            color: red;
+            font-weight: bold;
+        }
+
+        .honor .what {
+            color: #ffffff;
             line-height: 1.8;
             font-size: 17px;
         }
@@ -97,10 +78,19 @@
 
     <div class="wrap">
         <h1>荣誉榜</h1>
-        <p class="text">
-            2025 年 6 月，主席徐翊峰荣获第五届全国青少年科技教育成果展示大赛（省级区域赛）算法思维挑战赛一等奖
-        </p>
+        <div class="year-label">2025</div>
+        <div class="honor">
+            <p class="what">
+                <span class="who">主席徐翊峰</span> 荣获第五届全国青少年科技教育成果展示大赛（省级区域赛）算法思维挑战赛一等奖（2025 年 6 月）
+            </p>
+        </div>
         <img class="cert" src="1.jpg" alt="全国青少年科技教育成果展示大赛一等奖证书">
     </div>
+
+    <footer>
+        © 2026 面包护卫队 · 面包帝国万岁
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

@@ -3,65 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="面包护卫队（Bread Escort）官网——2024 年创立于上海惠民中学的传奇势力，了解我们的历史、荣誉与自制游戏面包杀。">
     <title>面包护卫队官网｜主页</title>
+    <link rel="stylesheet" href="style.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: linear-gradient(rgba(0, 0, 20, 0.55), rgba(0, 0, 20, 0.55)),
-                        url('星空.jpg') no-repeat center center fixed;
-            background-size: cover;
-            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
-        }
-
-        /* 顶部导航栏：Logo 在左上角，链接靠左排列 */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            background: rgba(0, 0, 0, 0.6);
-            display: flex;
-            align-items: center;
-            gap: 28px;
-            padding: 8px 24px;
-        }
-
-        nav .brand img {
-            height: 38px;
-            width: auto;
-            display: block;
-        }
-
-        nav a {
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 20px;
-        }
-
-        nav a:hover,
-        nav a.current {
-            color: greenyellow;
-        }
-
-        .wrap {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 16px;
-            text-align: center;
-        }
-
-        /* 图片自适应：不超出容器，保持比例 */
-        img {
-            max-width: 100%;
-            height: auto;
-            margin: 20px auto;
-        }
-
         /* 视频自适应：宽度跟随容器，高度按比例 */
         video {
             display: block;
@@ -86,6 +31,42 @@
             line-height: 1.8;
             font-size: 17px;
         }
+
+        p.text a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        /* 亮点统计块 */
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin: 24px auto;
+        }
+
+        .stat {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid greenyellow;
+            border-radius: 14px;
+            padding: 16px 28px;
+            min-width: 140px;
+        }
+
+        .stat .num {
+            display: block;
+            color: greenyellow;
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        .stat .label {
+            display: block;
+            color: #ffffff;
+            font-size: 15px;
+            margin-top: 6px;
+        }
     </style>
 </head>
 <body>
@@ -100,12 +81,32 @@
     <div class="wrap">
         <video src="视频1.mp4" controls preload="metadata"></video>
         <h2 class="text">面包护卫队｜Bread Escort</h2>
+
+        <div class="stats">
+            <div class="stat">
+                <span class="num">2024.11.26</span>
+                <span class="label">创立</span>
+            </div>
+            <div class="stat">
+                <span class="num">11 位</span>
+                <span class="label">成员</span>
+            </div>
+            <div class="stat">
+                <span class="num">1 项</span>
+                <span class="label">荣誉</span>
+            </div>
+        </div>
+
         <p class="text">
-            面包护卫队（英文名：Bread Escort），2024.11.26 日于上海市杨浦区惠民中学预备三班由首领徐翊峰创建的传奇势力，至今共 11 位成员
-        </p>
-        <p class="text">
-            在这个传奇势力不断发展中，刀削面集团和面包护卫队合并，至此，面包护卫队成员为：主席徐翊峰、副主席孙量呈、外交部长王晟、经济主席马丁、军事主席华思晨、秩序维护官王彦尧、宣传部长郑元沁、军事部长李昱诚、人大代表袁煜明和俞程潇，小人大代表李明哲等
+            由首领徐翊峰于 2024.11.26 日在上海市杨浦区惠民中学预备三班创立的传奇势力——从厕所三结义到面包帝国，我们的故事仍在继续。
+            <a href="关于我们.html">了解我们的历史与成员 →</a>
         </p>
     </div>
+
+    <footer>
+        © 2026 面包护卫队 · 面包帝国万岁
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

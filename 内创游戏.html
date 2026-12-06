@@ -3,58 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="面包护卫队内创游戏——面包杀，策略卡牌对战，武将马丁暗号：面包帝国万岁。">
     <title>面包护卫队官网｜内创游戏</title>
+    <link rel="stylesheet" href="style.css">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            background: linear-gradient(rgba(0, 0, 20, 0.55), rgba(0, 0, 20, 0.55)),
-                        url('星空.jpg') no-repeat center center fixed;
-            background-size: cover;
-            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
-        }
-
-        /* 顶部导航栏：Logo 在左上角，链接靠左排列 */
-        nav {
-            position: sticky;
-            top: 0;
-            z-index: 10;
-            background: rgba(0, 0, 0, 0.6);
-            display: flex;
-            align-items: center;
-            gap: 28px;
-            padding: 8px 24px;
-        }
-
-        nav .brand img {
-            height: 38px;
-            width: auto;
-            display: block;
-        }
-
-        nav a {
-            color: #ffffff;
-            text-decoration: none;
-            font-size: 20px;
-        }
-
-        nav a:hover,
-        nav a.current {
-            color: greenyellow;
-        }
-
-        .wrap {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 40px 16px;
-            text-align: center;
-        }
-
         h1 {
             color: #ffffff;
             font-size: 32px;
@@ -89,18 +41,37 @@
             transform: translateY(-4px);
         }
 
-        .game-name {
+        /* 封面图 + 标题叠加 */
+        .cover {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 16px;
+        }
+
+        .cover img {
             display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .cover-title {
+            position: absolute;
+            top: 14px;
+            left: 0;
+            right: 0;
             color: greenyellow;
-            font-size: 32px;
+            font-size: 36px;
             font-weight: bold;
-            margin-bottom: 12px;
+            letter-spacing: 8px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
         }
 
         .game-desc {
             display: block;
             color: #ffffff;
             font-size: 16px;
+            line-height: 1.8;
         }
     </style>
 </head>
@@ -119,9 +90,23 @@
             面包护卫队自主研发的游戏作品
         </p>
         <a class="game" href="https://hajifeng1.github.io/mianbaosha/" target="_blank" rel="noopener">
-            <span class="game-name">面包杀</span>
-            <span class="game-desc">点击进入游戏 →</span>
+            <span class="cover">
+                <img src="cover-mianbaosha.jpg" alt="面包杀游戏封面：法棍将军、吐司谋士与可颂弓箭手">
+                <span class="cover-title">面包杀</span>
+            </span>
+            <span class="game-desc">
+                面包护卫队自主打造的策略卡牌游戏：化身面包武将，排兵布阵、斗智斗勇，
+                在香气四溢的战场上夺取属于你的荣耀。<br><br>
+                总部链接——武将马丁暗号：面包帝国万岁<br><br>
+                点击进入游戏 →
+            </span>
         </a>
     </div>
+
+    <footer>
+        © 2026 面包护卫队 · 面包帝国万岁
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
